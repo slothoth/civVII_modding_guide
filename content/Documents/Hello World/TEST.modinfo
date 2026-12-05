@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mod id="slothoth-hello-world" version="1" xmlns="ModInfo">
+  <Properties>
+    <Name>Hello World</Name>
+    <Description>The long description of your mod, shown when a player selects it in the Mods screen.</Description>
+    <Authors>Slothoth</Authors>
+    <ShowInBrowser>1</ShowInBrowser>
+    <Package>MOD</Package>
+  </Properties>
+  <Dependencies>
+    <Mod id="base-standard" title="LOC_MODULE_BASE_STANDARD_NAME"/>
+  </Dependencies>
+  <ActionCriteria>
+    <Criteria id="always">
+      <AlwaysMet/>
+    </Criteria>
+  </ActionCriteria>
+  <ActionGroups>
+    <ActionGroup id="slothoth-hello-world-game" scope="game" criteria="always">
+      <Actions>
+        <UpdateDatabase>
+          <Item>main.sql</Item>
+        </UpdateDatabase>
+      </Actions>
+    </ActionGroup>
+  </ActionGroups>
+</Mod>
