@@ -14,7 +14,7 @@ This is a one-stop shop guide for how to Mod in Civ VII. It will collate togethe
 - [[Names and Descriptions. Localization]]
 - [[Glossary]]
 - [[Appendix of Tables]]
-# Lua 
+# UI Modding 
 - [[An Introduction to Javascript]]
 - [[Context Bridging.]]
 - [[User Interface Mod]]
